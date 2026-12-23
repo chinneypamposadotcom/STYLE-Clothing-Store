@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | STYLE</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">STYLE.</h1>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.html">Sign In</a></li>
+                <li><a href="cart.html">Cart</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Page Heading -->
+    <section class="products-header">
+        <p>OUR COLLECTION</p>
+        <h2>Explore Our Products</h2>
+        <span>Simple fashion. Timeless style.</span>
+    </section>
+
+    <!-- Men's Collection -->
+    <section class="products-section">
+
+        <h2>Men's Collection</h2>
+
+        <div class="product-container">
+
+            <div class="product-card">
+                <h3>Classic T-Shirt</h3>
+                <p>Simple and comfortable everyday wear.</p>
+                <h4>₱450.00</h4>
+                <button onclick="addToCart('Classic T-Shirt', 450)">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="product-card">
+                <h3>Casual Polo</h3>
+                <p>A clean and stylish casual outfit.</p>
+                <h4>₱650.00</h4>
+                <button onclick="addToCart('Casual Polo', 650)">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="product-card">
+                <h3>Denim Pants</h3>
+                <p>Classic denim for everyday style.</p>
+                <h4>₱850.00</h4>
+                <button onclick="addToCart('Denim Pants', 850)">
+                    Add to Cart
+                </button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Women's Collection -->
+    <section class="products-section">
+
+        <h2>Women's Collection</h2>
+
+        <div class="product-container">
+
+            <div class="product-card">
+                <h3>Basic Blouse</h3>
+                <p>A simple and elegant wardrobe essential.</p>
+                <h4>₱500.00</h4>
+                <button onclick="addToCart('Basic Blouse', 500)">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="product-card">
+                <h3>Casual Dress</h3>
+                <p>Comfortable style for everyday occasions.</p>
+                <h4>₱950.00</h4>
+                <button onclick="addToCart('Casual Dress', 950)">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="product-card">
+                <h3>Wide Leg Pants</h3>
+                <p>Modern fit with a relaxed look.</p>
+                <h4>₱750.00</h4>
+                <button onclick="addToCart('Wide Leg Pants', 750)">
+                    Add to Cart
+                </button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2>STYLE.</h2>
+        <p>Fashion is a way to express yourself.</p>
+        <p>&copy; 2026 STYLE Clothing Store. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
